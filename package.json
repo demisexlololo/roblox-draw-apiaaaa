@@ -1,0 +1,8 @@
+{
+  "name": "otootji-api",
+  "version": "1.0.0",
+  "main": "api/draw.js",
+  "dependencies": {
+    "jimp": "^0.22.12"
+  }
+}
